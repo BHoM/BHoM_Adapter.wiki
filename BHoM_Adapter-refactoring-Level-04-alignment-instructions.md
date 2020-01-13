@@ -92,9 +92,9 @@ It must be called `[SoftwareName]Config`, inherit from `ActionConfig` and sit in
 ### Dependency Types and Comparer
 Applies only if you have / make use of `DependencyTypes()` and `Comparer()`.
 
-1. `DependencyTypes()` (the **method**) is renamed to `GetDependencyTypes()`, and does not need to be implemented in the Toolkit anymore; instead, populate the Dictionary `m_DependencyTypes`.
+1. `DependencyTypes()` (the **method**) is renamed to `GetDependencyTypes()`, and does not need to be implemented in the Toolkit anymore; instead, populate the new **property** Dictionary `DependencyTypes`.
 
-   The method's content has been unified and moved in the base adapter. You just need to move its content to the new Dictionary **property ** called `DependencyTypes`, which some adapters already have. 
+   The method's content has been unified and moved in the base Adapter. You just need to use its content to populate the `DependencyTypes` dictionary (which some adapters already have). 
 
    You must populate the property `DependencyTypes` in the Adapter constructor. [Follow the example here](https://github.com/BHoM/GSA_Toolkit/blob/aaccbf32498e8f45a85dc447bc3d0984dd93fba3/GSA_Adapter/GSAAdapter.cs#L59-L68).
 
