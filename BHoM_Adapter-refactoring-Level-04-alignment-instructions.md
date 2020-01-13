@@ -92,17 +92,17 @@ It must be called `[SoftwareName]Config`, inherit from `ActionConfig` and sit in
 ### Dependency Types and Comparer
 Applies only if you have / make use of `DependencyTypes()` and `Comparer()`.
 
-1. `DependencyTypes()` is renamed to `GetDependencyTypes()`, and does not need to be implemented in the Toolkit anymore; instead, populate the Dictionary `m_DependencyTypes`.
+1. `DependencyTypes()` (the **method**) is renamed to `GetDependencyTypes()`, and does not need to be implemented in the Toolkit anymore; instead, populate the Dictionary `m_DependencyTypes`.
 
-   The method's content has been unified and moved in the base adapter. You just need to move its content to the new Dictionary `m_DependencyTypes`, which some adapters already have. 
+   The method's content has been unified and moved in the base adapter. You just need to move its content to the new Dictionary **property ** called `DependencyTypes`, which some adapters already have. 
 
-   You must populate `m_DependencyTypes` in the Adapter constructor. [Follow the example here](https://github.com/BHoM/GSA_Toolkit/blob/c7a6f9d8ec01039bd29bdae0991ad47265ce0bbd/GSA_Adapter/GSAAdapter.cs#L57-L66). 
+   You must populate the property `DependencyTypes` in the Adapter constructor. [Follow the example here](https://github.com/BHoM/GSA_Toolkit/blob/aaccbf32498e8f45a85dc447bc3d0984dd93fba3/GSA_Adapter/GSAAdapter.cs#L59-L68).
 
    Once this is done, delete the `DependencyTypes()` method from your toolkit.
 
-2. Similarly to point 1., the method `Comparer()` was renamed to `GetComparersForType()` and its implementation is provided in the base Adapter. Populate the Dictionary `m_adapterComparers ` instead.
+2. Similarly to point 1., the method `Comparer()` was renamed to `GetComparersForType()` and its implementation is provided in the base Adapter. Populate the Dictionary `AdapterComparers ` instead.
 
-   Do the same thing done for 1. [Follow the example here](https://github.com/BHoM/GSA_Toolkit/blob/c7a6f9d8ec01039bd29bdae0991ad47265ce0bbd/GSA_Adapter/GSAAdapter.cs#L48-L55). Delete the `Comparer()` method when done.
+   Do the same thing done for 1. [Follow the example here](https://github.com/BHoM/GSA_Toolkit/blob/aaccbf32498e8f45a85dc447bc3d0984dd93fba3/GSA_Adapter/GSAAdapter.cs#L50-L57). Delete the `Comparer()` method when done.
 
 3. **For structural adapters only** 
 
