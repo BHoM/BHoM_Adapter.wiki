@@ -11,7 +11,7 @@ Please follow them in the given order.
 	* [If you override the former &quot;Delete&quot;](#if-you-override-the-former-delete)
 	* [If you override the Execute:](#if-you-override-the-execute)
 * [Dependency Types and Comparer](#dependency-types-and-comparer)
-* [TEST!](#test!)
+* [TEST!](#test)
 
 <!-- End Document Outline -->
 
@@ -109,6 +109,6 @@ Applies only if you have / make use of `DependencyTypes()` and `Comparer()`.
 
    In order to obtain this, the dependency Types must include the dependency between `Load` and the relevant Structural Element (e.g. `Node`, `Bar`). Follow [the example from GSA here](https://github.com/BHoM/GSA_Toolkit/pull/130/files#r356124142).
 
-### TEST!
+### Test
 Please state how you tested the refactoring and attach any test file suitable for the scope in the PR.
 The test file should be easy enough to be followed by anyone not familiar with the Toolkit, otherwise please add some short instructions.
