@@ -11,6 +11,7 @@ Please follow them in the given order.
 	* [If you override the former &quot;Delete&quot;](#if-you-override-the-former-delete)
 	* [If you override the Execute:](#if-you-override-the-execute)
 * [Dependency Types and Comparer](#dependency-types-and-comparer)
+* [TEST!](#TEST!)
 
 <!-- End Document Outline -->
 
@@ -107,3 +108,7 @@ Applies only if you have / make use of `DependencyTypes()` and `Comparer()`.
    We now want to make sure that exporting Loads and their target element (Bar, Mesh, Point) can be done in the same Push (i.e. without having to Push the bars, Pull them back with their ID assigned, apply the Load to these latter ones and Push the load). 
 
    In order to obtain this, the dependency Types must include the dependency between `Load` and the relevant Structural Element (e.g. `Node`, `Bar`). Follow [the example from GSA here](https://github.com/BHoM/GSA_Toolkit/pull/130/files#r356124142).
+
+### TEST!
+Please state how you tested the refactoring and attach any test file suitable for the scope in the PR.
+The test file should be easy enough to be followed by anyone not familiar with the Toolkit, otherwise please add some short instructions.
