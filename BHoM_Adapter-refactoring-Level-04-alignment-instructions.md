@@ -31,7 +31,7 @@ Most of the Toolkits already follow these conventions, but better be safe:
    - Add a reference to `Structure_AdapterModule` into your adapter project.
    - Add the line    
       ```c#
-      BH.Adapter.Modules.ModuleLoader.LoadStructuralModules(this);
+      Modules.Structure.ModuleLoader(this);
       ```
      in the constructor of your Adapter. See [example for GSA here](https://github.com/BHoM/GSA_Toolkit/blob/0101161dc515a9668316a0c78354ee9c5a48a23d/GSA_Adapter/GSAAdapter.cs#L48).
 
