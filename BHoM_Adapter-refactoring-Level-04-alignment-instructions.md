@@ -31,9 +31,9 @@ Most of the Toolkits already follow these conventions, but better be safe:
    - Add a reference to `Structure_AdapterModule` into your adapter project.
    - Add the line    
       ```c#
-      Modules.Structure.ModuleLoader(this);
+     BH.Adapter.Modules.Structure.ModuleLoader.LoadModules(this);
       ```
-     in the constructor of your Adapter. See [example for GSA here](https://github.com/BHoM/GSA_Toolkit/blob/0101161dc515a9668316a0c78354ee9c5a48a23d/GSA_Adapter/GSAAdapter.cs#L48).
+     in the constructor of your Adapter. See [example for GSA here](https://github.com/BHoM/GSA_Toolkit/blob/6b6234d2ba1bf713a2c443becc3b9ae32569e25f/GSA_Adapter/GSAAdapter.cs#L48).
 
 ### Changes around CRUD methods (Create, Read, etc.)
 1. `Create` and `Read` are now `virtual`. If you had to implement them **just** because they were abstract, so you've left them empty, now you must delete them. If this means that your CRUD folder remains empty, delete also the folder.
