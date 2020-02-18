@@ -1,5 +1,9 @@
-The BHoM_Adapter is covered in a series of pages, the first being: [Introduction to BHoM_Adapter](https://github.com/BHoM/documentation/wiki/Introduction-to-the-BHoM_Adapter)
+The BHoM_Adapter is covered in a series of pages, the first being: 
 
+[Introduction to BHoM_Adapter](https://github.com/BHoM/documentation/wiki/Introduction-to-the-BHoM_Adapter)
+
+
+______________
 
 Other useful pages:
 - [Structure of the BHoM framework](https://github.com/BHoM/documentation/wiki/Structure-of-the-BHoM)
